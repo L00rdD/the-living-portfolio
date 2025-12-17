@@ -1,7 +1,8 @@
-# 🧱 Project Name
+# 🧱 The living portfolio 
 
-Short description of the project and its purpose.
-Include high-level context, stakeholders, and primary objectives.
+  The Living Portfolio — an interactive Flutter Web experience showcasing
+  my professional journey, projects, and technical expertise through an animated
+  and immersive presentation powered by Clean Architecture and Flutter Web.
 
 ---
 

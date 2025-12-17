@@ -1,6 +1,6 @@
 class DomainException implements Exception {
-  final String message;
   const DomainException(this.message);
+  final String message;
   @override
   String toString() => 'DomainException: $message';
 }

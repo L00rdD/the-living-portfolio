@@ -1,5 +1,8 @@
-name: flutter_clean_template
-description: Clean Architecture Flutter project template (TDD, BLoC, Freezed, GetIt, Dartz)
+name: the_living_portfolio 
+description: 
+  The Living Portfolio (TLP) — an interactive Flutter Web experience showcasing
+  my professional journey, projects, and technical expertise through an animated
+  and immersive presentation powered by Clean Architecture and Flutter Web.
 publish_to: 'none'
 
 version: 1.0.0+1
@@ -35,6 +38,7 @@ dev_dependencies:
   build_runner: ^2.4.8
   freezed: ^3.0.0
   test: ^1.25.0
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
